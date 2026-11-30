@@ -4,12 +4,12 @@
 
 ### Transforming Sales Data into Actionable Business Insights
 
-![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-Analytics-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Data_Analysis-orange?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Data_Analytics-orange?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 
-**Data Analytics | Business Intelligence | Interactive Dashboard**
+**Data Analytics | Business Intelligence | Data Visualization**
 
 </div>
 
@@ -17,29 +17,29 @@
 
 ## 📌 Project Overview
 
-Enterprise Sales Analytics Dashboard is an end-to-end
-data analytics project designed to transform raw sales
-data into meaningful and actionable business insights.
+Enterprise Sales Analytics Dashboard is an end-to-end data
+analytics project focused on analyzing enterprise-level sales
+data to generate meaningful business insights.
 
-The project combines MySQL for database management
-and analytical querying with Microsoft Excel for data
-visualization, interactive reporting, and business
-performance monitoring.
+The project integrates MySQL for database management and
+analytical queries with Microsoft Excel for data visualization
+and interactive dashboard development.
 
-It demonstrates a practical understanding of relational
-databases, SQL analytics, business KPIs, dashboard
-development, and data-driven decision-making.
+It provides a structured approach to evaluating sales
+performance, profitability, regional contributions, product
+categories, sales trends, and discount patterns.
 
 ---
 
 ## 🎯 Project Objectives
 
 - Design a structured relational sales database.
-- Extract meaningful insights using SQL queries.
-- Analyze sales, revenue, profit, and discounts.
-- Evaluate regional and product-level performance.
+- Extract and analyze sales data using SQL queries.
+- Evaluate overall sales and profitability.
+- Analyze regional and category-wise performance.
 - Identify monthly and yearly sales trends.
-- Analyze the relationship between discounts and profit.
+- Identify high-performing and profitable products.
+- Evaluate the relationship between discounts and profit.
 - Develop an interactive Excel dashboard.
 - Support data-driven business decisions.
 
@@ -49,14 +49,14 @@ development, and data-driven decision-making.
 
 | Technology | Purpose |
 |---|---|
-| MySQL | Relational database management |
+| MySQL | Database management |
 | MySQL Workbench | Database design and query execution |
-| SQL | Data extraction and business analysis |
+| SQL | Data extraction and business analytics |
 | Microsoft Excel | Data analysis and visualization |
 | Pivot Tables | Data aggregation and summarization |
-| Pivot Charts | Business performance visualization |
+| Excel Charts | Business performance visualization |
 | Slicers | Interactive dashboard filtering |
-| GitHub | Version control and project documentation |
+| GitHub | Project hosting and documentation |
 
 ---
 
@@ -64,193 +64,187 @@ development, and data-driven decision-making.
 
 ```mermaid
 flowchart TD
-    A[Raw Sales Data] --> B[MySQL Database]
-    B --> C[Relational Database Design]
-    C --> D[SQL Business Queries]
-    D --> E[Data Extraction]
-    E --> F[Microsoft Excel]
-    F --> G[Pivot Tables]
-    G --> H[Pivot Charts and Slicers]
-    H --> I[Interactive Sales Dashboard]
-    I --> J[Business Insights]
-    J --> K[Data-Driven Decisions]
+    A[Enterprise Sales Data] --> B[MySQL Database]
+    B --> C[SQL Business Queries]
+    C --> D[Data Extraction and Analysis]
+    D --> E[Microsoft Excel]
+    E --> F[Pivot Tables]
+    F --> G[Charts and Slicers]
+    G --> H[Interactive Dashboard]
+    H --> I[Business Insights]
+
+    style A fill:#4479A1,color:#fff
+    style B fill:#00758F,color:#fff
+    style E fill:#217346,color:#fff
+    style H fill:#6C63FF,color:#fff
+    style I fill:#198754,color:#fff
 ```
 
 ---
 
-## 🔄 Data Analytics Workflow
+## 🔄 Project Workflow
 
 ```mermaid
 flowchart LR
-    A[Data Collection] --> B[Database Setup]
+    A[Sales Data] --> B[Database Setup]
     B --> C[SQL Analysis]
     C --> D[Data Summarization]
     D --> E[Visualization]
     E --> F[Business Insights]
 ```
 
+| Stage | Description |
+|---|---|
+| Data Collection | Collect enterprise sales information |
+| Database Setup | Organize sales data in MySQL |
+| SQL Analysis | Execute business-oriented analytical queries |
+| Data Summarization | Aggregate sales and profit information |
+| Visualization | Create Excel charts and Pivot Tables |
+| Dashboard Development | Present interactive business reports |
+| Business Insights | Interpret sales performance and trends |
+
 ---
 
 ## ✨ Key Features
 
-| Feature | Description |
-|---|---|
-| Relational Database | Structured storage of enterprise sales data |
-| SQL Analytics | Business-oriented analytical queries |
-| Sales Analysis | Evaluation of overall sales performance |
-| Profit Analysis | Identification of profitable products and categories |
-| Regional Analysis | Comparison of geographical sales performance |
-| Discount Analysis | Evaluation of discounts and profitability |
-| Trend Analysis | Monthly and yearly sales performance |
-| Interactive Dashboard | Dynamic reporting using Excel |
-| Dashboard Filters | Interactive data exploration using slicers |
+- Structured relational sales database.
+- Business-oriented SQL queries.
+- Sales and profit analysis.
+- Region-wise performance analysis.
+- Category and sub-category analysis.
+- Product profitability analysis.
+- Monthly and yearly sales trends.
+- Discount and profit analysis.
+- Interactive Excel dashboard.
+- Dynamic filtering using slicers.
+- Visual business performance reports.
 
 ---
 
 ## 📈 Key Performance Indicators
 
-The project focuses on the following business metrics:
-
-| KPI | Business Purpose |
+| KPI | Description |
 |---|---|
-| Total Sales | Measure overall sales performance |
-| Total Profit | Evaluate business profitability |
-| Profit Margin | Understand profitability relative to sales |
-| Average Discount | Evaluate discounting strategies |
-| Regional Sales | Compare geographical performance |
-| Category Sales | Identify high-performing categories |
-| Product Profitability | Identify profitable products |
-| Monthly Sales | Monitor sales trends over time |
-| Yearly Sales | Evaluate annual business performance |
-
-### KPI Formulas
-
-**Total Sales**
-
-Total Sales = SUM(Sales)
-
-**Total Profit**
-
-Total Profit = SUM(Profit)
-
-**Profit Margin**
-
-Profit Margin (%) = (Total Profit / Total Sales) × 100
-
-**Average Discount**
-
-Average Discount = SUM(Discount) / Number of Records
+| Total Sales | Overall sales generated |
+| Total Profit | Overall business profitability |
+| Regional Sales | Sales distribution across regions |
+| Category Sales | Sales performance by product category |
+| Sub-Category Sales | Detailed product category performance |
+| Product Profitability | Profit generated by individual products |
+| Monthly Sales | Sales performance across months |
+| Yearly Sales | Annual sales performance |
+| Discount Analysis | Relationship between discounts and profit |
 
 ---
 
 ## 🔍 SQL Business Analysis
 
-The SQL analysis focuses on answering important
-business questions.
+The SQL analysis focuses on extracting meaningful
+business insights from enterprise sales data.
 
-### 1. Overall Sales Performance
+### Overall Sales and Profit
 
-- What are the total sales and profit?
-- What is the overall profit margin?
-- How does business performance change over time?
+- Calculate total sales.
+- Calculate total profit.
+- Evaluate overall business performance.
 
-### 2. Regional Performance
+### Regional Performance
 
-- Which region generates the highest sales?
-- Which region contributes the highest profit?
-- Which regions require performance improvement?
+- Compare sales across different regions.
+- Analyze region-wise profitability.
+- Identify high-performing regions.
 
-### 3. Product Performance
+### Category and Sub-Category Analysis
 
-- Which products generate the highest profit?
-- Which products contribute the most sales?
-- Which products demonstrate lower profitability?
+- Compare sales across product categories.
+- Analyze category-wise profit.
+- Evaluate sub-category performance.
 
-### 4. Category Analysis
+### Product Profitability
 
-- Which product category performs best?
-- How do sub-categories contribute to sales?
-- Which categories generate higher profit?
+- Identify top profitable products.
+- Analyze product-wise sales.
+- Compare product performance.
 
-### 5. Sales Trend Analysis
+### Sales Trend Analysis
 
-- How do sales vary across months?
-- Which periods generate higher revenue?
-- How does yearly sales performance change?
+- Analyze monthly sales trends.
+- Compare yearly sales performance.
+- Identify changes in sales over time.
 
-### 6. Discount Impact Analysis
+### Discount Analysis
 
-- How do discounts relate to profitability?
-- Are higher discounts associated with lower profit?
-- Which discount levels require further investigation?
+- Analyze discount patterns.
+- Evaluate the relationship between discounts and profit.
+- Identify discount levels associated with lower profitability.
 
----
+### SQL Script
 
-## 💻 SQL Concepts
-
-The project demonstrates SQL concepts relevant to
-business analytics, including:
-
-- SELECT statements
-- WHERE conditions
-- GROUP BY
-- ORDER BY
-- HAVING
-- Aggregate functions
-- Relational database design
-- Table relationships
-- SQL joins
-- Date-based analysis
-- Business metric calculations
+[View Enterprise Sales Analytics SQL](./enterprise%20sales%20analytics.sql)
 
 ---
 
 ## 📊 Excel Dashboard
 
-The interactive Excel dashboard presents sales
-performance through summarized reports and
-visualizations.
+The Excel dashboard provides a visual representation
+of enterprise sales performance using Pivot Tables,
+charts, and interactive filters.
 
 ### Dashboard Components
 
-- Total Sales KPI
-- Total Profit KPI
-- Regional Sales Analysis
-- Category Performance Analysis
-- Sub-Category Performance
-- Monthly Sales Trends
-- Yearly Sales Trends
-- Product Profitability Analysis
-- Discount and Profit Analysis
-- Interactive Slicers
-
-### Excel Features
-
-| Feature | Application |
+| Component | Purpose |
 |---|---|
-| Pivot Tables | Summarizing sales data |
-| Pivot Charts | Visualizing business performance |
-| Slicers | Filtering dashboard information |
-| Charts | Comparing business metrics |
-| Dashboard Layout | Presenting insights clearly |
+| Sales Analysis | Visualize overall sales performance |
+| Profit Analysis | Evaluate business profitability |
+| Category Analysis | Compare product category performance |
+| Regional Analysis | Analyze geographical sales distribution |
+| Trend Analysis | Visualize monthly and yearly sales |
+| Discount Analysis | Evaluate discount and profit patterns |
+| Slicers | Filter dashboard information interactively |
+
+### Product Categories
+
+The sales analysis includes three major product categories:
+
+| Category | Analysis |
+|---|---|
+| Furniture | Sales and profitability of furniture products |
+| Office Supplies | Performance of office-related products |
+| Technology | Sales and profitability of technology products |
+
+### Excel Workbook
+
+[View or Download Sales Dashboard](./sales_dashboard.xlsx.xlsx)
 
 ---
 
 ## 🖼️ Dashboard Preview
 
-### Sales Analytics Dashboard
+### Dashboard 1 — Category and Sales Performance
 
 <div align="center">
 
-![Sales Dashboard](Screenshots/pivot_dashboard.png)
+<img src="./pivot_dashboard.png" width="100%" alt="Category and Sales Performance Dashboard">
 
 </div>
 
-### Interactive Slicer View
+---
+
+### Dashboard 2 — Sales Analytics
 
 <div align="center">
 
-![Interactive Slicers](Screenshots/slicers_view.png)
+<img src="./pivot_dashboard2.png" width="100%" alt="Sales Analytics Dashboard">
+
+</div>
+
+---
+
+### Dashboard 3 — Business Performance Analysis
+
+<div align="center">
+
+<img src="./pivot_dashboard3.png" width="100%" alt="Business Performance Dashboard">
 
 </div>
 
@@ -258,20 +252,20 @@ visualizations.
 
 ## 📉 Business Insights
 
-The project enables the analysis of:
-
 | Analysis Area | Business Value |
 |---|---|
-| Regional Performance | Identify high-performing and underperforming regions |
-| Category Performance | Understand product category contributions |
-| Product Profitability | Identify profitable products |
-| Monthly Trends | Understand seasonal sales patterns |
-| Yearly Trends | Evaluate long-term business performance |
-| Discount Analysis | Assess discount strategies and profitability |
+| Sales Performance | Understand overall business performance |
+| Profitability | Evaluate business profitability |
+| Regional Analysis | Compare regional sales contributions |
+| Category Analysis | Identify high-performing product categories |
+| Product Analysis | Identify profitable products |
+| Monthly Trends | Understand changes in monthly sales |
+| Yearly Trends | Evaluate annual sales performance |
+| Discount Analysis | Assess relationships between discounts and profitability |
 
-These insights can support management decisions
-related to sales planning, product strategy, regional
-performance, and discount optimization.
+The analysis supports sales planning, product performance
+evaluation, regional business strategies, and profitability
+assessment.
 
 ---
 
@@ -280,32 +274,26 @@ performance, and discount optimization.
 ```text
 Enterprise-Sales-Analytics/
 │
-├── SQL/
-│   ├── create_tables.sql
-│   ├── insert_data.sql
-│   └── business_queries.sql
-│
-├── Excel/
-│   └── sales_dashboard.xlsx
-│
-├── Screenshots/
-│   ├── pivot_dashboard.png
-│   └── slicers_view.png
-│
-└── README.md
+├── enterprise sales analytics.sql
+├── sales_dashboard.xlsx.xlsx
+├── pivot_dashboard.png
+├── pivot_dashboard2.png
+├── pivot_dashboard3.png
+├── README.md
+└── README.md.txt
 ```
 
 ### File Description
 
 | File | Description |
 |---|---|
-| create_tables.sql | Database schema and table creation |
-| insert_data.sql | Sales data insertion |
-| business_queries.sql | Business analytics queries |
-| sales_dashboard.xlsx | Interactive Excel dashboard |
-| pivot_dashboard.png | Dashboard preview |
-| slicers_view.png | Interactive filtering preview |
-| README.md | Complete project documentation |
+| enterprise sales analytics.sql | Database and business analytics SQL script |
+| sales_dashboard.xlsx.xlsx | Interactive Excel sales dashboard |
+| pivot_dashboard.png | Dashboard screenshot 1 |
+| pivot_dashboard2.png | Dashboard screenshot 2 |
+| pivot_dashboard3.png | Dashboard screenshot 3 |
+| README.md | Project documentation |
+| README.md.txt | Original text documentation |
 
 ---
 
@@ -316,138 +304,80 @@ Enterprise-Sales-Analytics/
 - MySQL Server
 - MySQL Workbench
 - Microsoft Excel
-- Git (Optional)
 
-### Step 1: Clone the Repository
+### Step 1 — Download the Repository
 
-Clone this repository using its GitHub repository URL,
-or download the project files directly.
-
-### Step 2: Configure the Database
-
-Open MySQL Workbench and connect to your local
-MySQL Server.
-
-Execute:
-
-```sql
-SOURCE SQL/create_tables.sql;
-```
-
-Alternatively, open `create_tables.sql` directly
-in MySQL Workbench and execute the script.
-
-### Step 3: Insert Sales Data
-
-Open and execute:
+Download the project using the GitHub Code menu.
 
 ```text
-SQL/insert_data.sql
+Code → Download ZIP
 ```
 
-### Step 4: Execute Business Queries
+Extract the project files to your local system.
 
-Open:
+### Step 2 — Database Configuration
+
+1. Open MySQL Workbench.
+2. Connect to your MySQL Server.
+3. Open the following SQL file:
 
 ```text
-SQL/business_queries.sql
+enterprise sales analytics.sql
 ```
 
-Execute the queries to analyze sales, profit,
-products, categories, regions, and discounts.
+4. Review and execute the required SQL statements.
+5. Verify the database tables and sales data.
 
-### Step 5: Explore the Dashboard
+### Step 3 — Execute SQL Queries
 
-Open:
+Execute the analytical queries available in the SQL script
+to explore sales, profit, regions, categories, products,
+sales trends, and discounts.
+
+### Step 4 — Open Excel Dashboard
+
+Open the following workbook in Microsoft Excel:
 
 ```text
-Excel/sales_dashboard.xlsx
+sales_dashboard.xlsx.xlsx
 ```
 
-Use Pivot Tables, charts, and slicers to explore
-business performance interactively.
+Explore the worksheets, Pivot Tables, charts, and slicers.
 
 ---
 
-## 🧠 Skills Demonstrated
+## ⚠️ Project Limitations
 
-- SQL Programming
-- Relational Database Management
-- Data Analysis
-- Business Analytics
-- Microsoft Excel
-- Pivot Tables and Pivot Charts
-- Dashboard Development
-- KPI Analysis
-- Data Visualization
-- Analytical Thinking
-- Business Problem-Solving
-- Technical Documentation
-
----
-
-## 📚 Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- Designing structured relational databases.
-- Writing business-oriented SQL queries.
-- Extracting and interpreting sales data.
-- Understanding key business performance indicators.
-- Analyzing revenue, profitability, and discounts.
-- Developing interactive Excel dashboards.
-- Presenting business insights through data storytelling.
-- Documenting an end-to-end analytics project.
-
----
-
-## ⚠️ Current Limitations
-
-- Dashboard analysis depends on the available sales dataset.
-- Data quality affects the accuracy of generated insights.
+- Analysis depends on the available sales dataset.
+- Data quality affects the reliability of business insights.
+- Discount analysis identifies relationships rather than
+  proving causation.
 - The project focuses on SQL and Excel-based analytics.
-- Predictive analytics and real-time reporting are outside
-  the current project scope.
+- Real-time reporting is outside the current project scope.
 
 ---
 
 ## 🔮 Future Enhancements
 
-- [ ] Automated data refresh
-- [ ] Advanced SQL analytical queries
+- [ ] Automated dashboard data refresh
+- [ ] Advanced SQL analytics
 - [ ] Power BI dashboard integration
-- [ ] Python-based exploratory data analysis
-- [ ] Sales forecasting
 - [ ] Customer segmentation
+- [ ] Sales forecasting
 - [ ] Automated business reporting
-- [ ] Interactive web-based analytics dashboard
 
 ---
 
-## 🎤 Interview Explanation
+## 📝 Conclusion
 
-> Developed an end-to-end Enterprise Sales Analytics
-> Dashboard using MySQL and Microsoft Excel to analyze
-> sales, profitability, regional performance, product
-> categories, and discount patterns. Implemented
-> business-oriented SQL queries and interactive Excel
-> dashboards using Pivot Tables, charts, and slicers
-> to support data-driven decision-making.
+The Enterprise Sales Analytics Dashboard demonstrates
+an end-to-end approach to sales data analysis using
+MySQL and Microsoft Excel.
 
----
-
-## 👩‍💻 Author
-
-### Gade Ameesha
-
-**Computer Science and Engineering Graduate**
-
-Interests: Software Development, Data Analytics,
-Database Management, and Software Testing.
-
-[![GitHub](https://img.shields.io/badge/GitHub-GadeAmeesha-black?style=for-the-badge&logo=github)](https://github.com/GadeAmeesha)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gade-ameesha/)
+By combining structured database management,
+business-oriented SQL queries, and interactive
+visualization, the project provides meaningful insights
+into sales performance, profitability, and business trends.
 
 ---
 
@@ -457,9 +387,6 @@ Database Management, and Software Testing.
 
 **Analyze Data • Discover Insights • Drive Decisions**
 
-⭐ If you find this project useful, consider starring
-the repository.
-
-**Developed by Gade Ameesha**
+Developed by **Gade Ameesha**
 
 </div>
